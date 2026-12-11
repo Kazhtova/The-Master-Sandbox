@@ -4,8 +4,6 @@
 
 ## About The Project (Tentang Project)
 
-
-
 [Website ini dibuat untuk mengelola data siswa dengan data dosennya dan dapat memasukkan buku apa saja yang ditulis oleh siswa ataupun dosen.]
 
 ### Key Features
